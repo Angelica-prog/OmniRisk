@@ -1,0 +1,15 @@
+OMNIRISK DASHBOARD — WINDOWS QUICK START
+
+1. Open Anaconda Prompt or a terminal in this OmniRisk folder.
+2. Install dependencies:
+   pip install -r requirements.txt
+
+3. Terminal window 1 (leave it running):
+   uvicorn app.main:app --reload
+
+4. Terminal window 2 (same OmniRisk folder):
+   streamlit run dashboard.py
+
+5. Open the Streamlit URL shown in the second terminal (usually http://localhost:8501).
+
+The FastAPI backend must stay running while you use the dashboard.
